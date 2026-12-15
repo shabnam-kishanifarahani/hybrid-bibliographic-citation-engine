@@ -56,6 +56,6 @@ This repository preserves the implementation submitted for the course. The READM
 
 ## Interactive Extension
 
-The original query engine was later extended into the [Bibliographic & Citation Explorer](https://github.com/shabnam-kishanifarahani/bibliographic-citation-explorer), introducing an interactive interface for bibliographic search, citation network exploration, self-citation analysis and data visualization.
+Building on our original coursework project, Shabnam Kishanifarahani developed a browser-based interface for exploring the same bibliographic and citation dataset without setting up the original database environment.
 
-[Explore the Interactive Website](https://shabnam-kishanifarahani.github.io/bibliographic-citation-explorer/)
+[Explore the website](https://shabnam-kishanifarahani.github.io/bibliographic-citation-explorer/) · [Source code and documentation](https://github.com/shabnam-kishanifarahani/bibliographic-citation-explorer)
